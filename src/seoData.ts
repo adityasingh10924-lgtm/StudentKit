@@ -1,4 +1,4 @@
-export const DEFAULT_SITE_URL = "https://studentkit.pages.dev";
+export const DEFAULT_SITE_URL = "https://studentkit.kit-tools.workers.dev";
 export const SITE_NAME = "StudentKit";
 
 export type ToolId =
